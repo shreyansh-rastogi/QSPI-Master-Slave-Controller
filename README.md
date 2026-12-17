@@ -186,8 +186,6 @@ flowchart LR
 └── tb/
     ├── qspi_monitor.v           passive pin-level monitor (simulation only)
     ├── tb_qspi.v                basic single-slave testbench
-    ├── tb_qspi_mon.v            single slave + monitor + three-way scoreboard
-    ├── tb_slave_bfm.v           slave-only tests with a hand-driven master
     ├── tb_qspi_2slave.v         detailed two-slave testbench
     └── tb_qspi_2slave_demo.v    short, readable two-slave demo
 ```
