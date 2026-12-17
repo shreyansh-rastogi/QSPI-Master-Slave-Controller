@@ -24,7 +24,6 @@ A synthesizable **Quad SPI (QSPI) master and slave** written in Verilog-2001, wi
 7. [Design decisions](#design-decisions)
 8. [Limitations](#limitations)
 9. [Future work](#future-work)
-10. [License and author](#license-and-author)
 
 ---
 
@@ -375,10 +374,4 @@ The two bugs not caught change only which internal clock edge a register uses (m
 - A bus wrapper (AXI-Lite or APB) with a slave-select register.
 - Hardware bring-up on an FPGA board with timing constraints.
 
----
 
-## License and author
-
-License: not yet specified. Add a `LICENSE` file before publishing (MIT or Apache-2.0 are common choices).
-
-Author: _add your name and institution here_.
